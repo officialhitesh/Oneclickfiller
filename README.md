@@ -1,4 +1,4 @@
-# OneClickFiller ⚡
+# OneClickFiller 
 
 > Fill your college feedback form in a single click.
 > Built with 💜 by students of **Amity University**.
