@@ -75,7 +75,7 @@ Mobile browsers don't support extensions — desktop only.
 ```
 
 ---
-
+---
 ## 🧪 Development
 
 ```bash
