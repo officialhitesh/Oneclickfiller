@@ -1,118 +1,181 @@
-# OneClickFiller 
+# ⚡ OneClickFiller
 
-> Fill your college feedback form in a single click.
-> Built with 💜 by students of **Amity University**.
+**Your college feedback. Filled in seconds.**
 
-OneClickFiller is a funky, modern Chrome extension that auto-fills repetitive college feedback forms. Pick a vibe (Strongly Agree → Strongly Disagree), choose Yes/No, drop a comment, and hit **Fill the Form**. Done in a blink.
+OneClickFiller is a lightweight Chrome extension designed to make repetitive college feedback forms easier to complete. Choose your preferred ratings, select Yes/No responses, add a custom comment, and fill the entire form with a single click.
 
----
-
-## ✨ Features
-
-- 🎯 **One-click fill** for rating-scale questions (Strongly Agree → Strongly Disagree)
-- 👍 **Yes / No** quick selection
-- 💬 **Custom feedback comment** auto-filled into every textarea
-- 🚀 **Auto-submit** toggle (optional)
-- 🎨 **Funky modern UI** — gradients, glassmorphism, animated logo
-- 💾 **Remembers your last selection** via `chrome.storage.local`
-- 🌐 **Works on any feedback form** that uses standard radio buttons + labels
+Built by students of **Amity University**, for students who value their time.
 
 ---
 
-## 🌍 Browser & Device Support
+## 🚀 What Can It Do?
 
-| Browser           | Windows | macOS | Linux | ChromeOS | Mobile |
-| ----------------- | :-----: | :---: | :---: | :------: | :----: |
-| Chrome            |   ✅    |  ✅   |  ✅   |    ✅    |   ❌   |
-| Edge              |   ✅    |  ✅   |  ✅   |    —     |   ❌   |
-| Brave             |   ✅    |  ✅   |  ✅   |    —     |   ❌   |
-| Arc               |   ✅    |  ✅   |   —   |    —     |   ❌   |
-| Opera / Vivaldi   |   ✅    |  ✅   |  ✅   |    —     |   ❌   |
-| Firefox           |  ⚠️*   | ⚠️*  | ⚠️*  |    —     |   ❌   |
-| Safari            |   ❌    |  ❌   |   —   |    —     |   ❌   |
-
-\* Firefox: works as a temporary add-on via `about:debugging`.
-Mobile browsers don't support extensions — desktop only.
+| Feature | Description |
+|---|---|
+| 🎯 Quick Ratings | Automatically select ratings from Strongly Agree to Strongly Disagree. |
+| 👍 Yes / No Selection | Fill Yes/No questions instantly. |
+| 💬 Smart Comments | Add one custom comment to all text fields. |
+| ⚡ Auto Submit | Optionally submit the form after filling. |
+| 💾 Saved Preferences | Remembers your previous selections using Chrome Storage. |
+| 🎨 Modern Interface | Enjoy a vibrant UI with gradients, glass effects, and animations. |
+| 🌐 Broad Compatibility | Supports feedback forms using standard HTML radio buttons and labels. |
 
 ---
 
-## 📦 Installation
+## 🖥️ Platform Compatibility
 
-1. **Download** the latest `oneclickfiller.zip` from the website or this repo.
-2. **Unzip** it anywhere on your computer (keep the folder safe).
-3. Open `chrome://extensions` in your browser.
-4. Enable **Developer mode** (top-right toggle).
-5. Click **Load unpacked** and select the unzipped `oneclickfiller` folder.
-6. Pin the extension to your toolbar via the 🧩 puzzle icon.
-7. Open your feedback form → click the OneClickFiller icon → fill → submit. 🎉
+OneClickFiller is designed primarily for desktop browsers.
 
-> If Chrome says *"Manifest file is missing or unreadable"*, you picked the wrong folder — select the folder that **contains** `manifest.json`, not its parent.
+| Browser | Support |
+|---|---|
+| Google Chrome | ✅ Supported |
+| Microsoft Edge | ✅ Supported |
+| Brave | ✅ Supported |
+| Arc | ✅ Supported |
+| Opera | ✅ Supported |
+| Vivaldi | ✅ Supported |
+| Firefox | ⚠️ Temporary add-on via `about:debugging` |
+| Safari | ❌ Not supported |
+
+**Operating Systems:** Windows, macOS, Linux, and ChromeOS (where supported).
+
+**Mobile:** Not supported.
 
 ---
 
-## 🛠 Tech Stack
+## 📥 Getting Started
 
-- **Extension:** Manifest V3, vanilla JS, vanilla CSS
-- **Landing page:** TanStack Start (React 19) + Tailwind CSS v4 + Vite 7
-- **Hosting:** Lovable Cloud
+Follow these steps to install OneClickFiller manually:
+
+1. Download `oneclickfiller.zip` from the project website or GitHub repository.
+2. Extract the ZIP file to a folder on your computer.
+3. Open Chrome and navigate to `chrome://extensions`.
+4. Turn on **Developer mode**.
+5. Select **Load unpacked**.
+6. Choose the extracted folder containing `manifest.json`.
+7. Pin OneClickFiller to your browser toolbar.
+8. Open your college feedback form and launch the extension.
+
+**That's it!** Configure your responses and click **Fill the Form**.
+
+> **Installation tip:** If you encounter a "Manifest file is missing or unreadable" error, make sure you select the folder that directly contains `manifest.json`.
 
 ---
 
-## 📁 Project Structure
+## 🧰 Built With
 
-```
-├── extension/              # The Chrome extension source
+The project uses a combination of lightweight browser technologies and modern frontend tools.
+
+| Technology | Purpose |
+|---|---|
+| JavaScript | Extension functionality |
+| HTML & CSS | Extension interface |
+| Chrome Manifest V3 | Browser extension architecture |
+| React 19 | Landing page UI |
+| TanStack Start | Web application framework |
+| Tailwind CSS v4 | Styling |
+| Vite 7 | Development and build tooling |
+| Lovable Cloud | Hosting |
+
+---
+
+## 📂 Repository Structure
+
+```text
+OneClickFiller/
+│
+├── extension/
 │   ├── manifest.json
 │   ├── popup.html
 │   ├── popup.css
 │   ├── popup.js
 │   └── icon.png
+│
 ├── public/
-│   └── oneclickfiller.zip  # Packaged extension (downloadable)
-└── src/                    # Landing-page website
-    └── routes/
-        └── index.tsx
+│   └── oneclickfiller.zip
+│
+├── src/
+│   └── routes/
+│       └── index.tsx
+│
+└── README.md
 ```
 
 ---
 
-## 🧪 Development
+## ⚙️ Local Development
+
+**Prerequisites**
+- Bun installed on your system.
+- Git installed on your system.
+- Google Chrome for extension testing.
+
+**1. Clone the repository**
 
 ```bash
-# install deps
-bun install
-
-# run the landing page
-bun run dev
-
-# repackage the extension after editing files in /extension
-cd extension && zip -r ../public/oneclickfiller.zip .
+git clone <your-repository-url>
+cd OneClickFiller
 ```
 
-After repackaging, reload the extension in `chrome://extensions` to see your changes.
+**2. Install dependencies**
+
+```bash
+bun install
+```
+
+**3. Start the landing page**
+
+```bash
+bun run dev
+```
+
+**4. Package the Chrome extension**
+
+Whenever you modify files inside the `extension` directory, regenerate the ZIP package:
+
+```bash
+cd extension
+zip -r ../public/oneclickfiller.zip .
+```
+
+**5. Reload the extension**
+
+Navigate to `chrome://extensions`, locate OneClickFiller, and click the reload icon.
 
 ---
 
-## ⚠️ Disclaimer
+## 🔒 Responsible Usage
 
-OneClickFiller is a student-built helper. Please use a **fair and honest decision** while submitting your feedback. Your responses shape your teachers and your college — give feedback that genuinely reflects your experience.
+OneClickFiller is intended to simplify repetitive form interactions, not to replace genuine student opinions.
 
-The makers are **not responsible** for misuse, dishonest submissions, or any consequences arising from automated form filling. Use responsibly.
+Feedback plays an important role in improving teaching quality and the overall academic experience. Students should select responses that honestly represent their experiences.
 
----
-
-## 👨‍🎓 Made By
-
-Students of **Amity University** — for students, by students. 💜
+The developers are not responsible for misuse, inaccurate submissions, or consequences resulting from automated form filling.
 
 ---
 
-## 📄 License
+## 👨‍💻 About the Project
 
+Created by students of **Amity University** with one simple goal:
 
+**Spend less time filling repetitive forms and more time on things that matter.**
 
-## 🏷 Suggested GitHub Repo Description
+Made with 💜 for the student community.
 
-> ⚡ OneClickFiller — A funky Chrome extension that auto-fills college feedback forms in one click. Pick your rating, write a comment, hit fill. Built by students of Amity University.
+---
 
-**Suggested topics:** `chrome-extension` `manifest-v3` `feedback-form` `productivity` `student-project` `amity-university` `javascript` `auto-fill`
+## 📜 License
+
+License information will be added soon.
+
+---
+
+## 🏷️ Repository Information
+
+**Suggested Description:**
+
+A modern Chrome extension that automates repetitive college feedback forms with one-click ratings, Yes/No selections, and custom comments.
+
+**GitHub Topics:**
+
+`chrome-extension` `manifest-v3` `javascript` `productivity` `student-project` `feedback-automation` `amity-university` `browser-extension`
