@@ -1,7 +1,7 @@
 # OneClickFiller ⚡
 
 > Fill your college feedback form in a single click.
-> Built with 💜 by students of **Amity University**.
+> Hitesh Kumar .
 
 OneClickFiller is a funky, modern Chrome extension that auto-fills repetitive college feedback forms. Pick a vibe (Strongly Agree → Strongly Disagree), choose Yes/No, drop a comment, and hit **Fill the Form**. Done in a blink.
 
