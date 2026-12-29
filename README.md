@@ -109,9 +109,7 @@ Students of **Amity University** — for students, by students. 💜
 
 ## 📄 License
 
-MIT — free to use, modify, and share.
 
----
 
 ## 🏷 Suggested GitHub Repo Description
 
