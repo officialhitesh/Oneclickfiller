@@ -172,9 +172,7 @@ License information will be added soon.
 
 ## 🏷️ Repository Information
 
-**Suggested Description:**
 
-A modern Chrome extension that automates repetitive college feedback forms with one-click ratings, Yes/No selections, and custom comments.
 
 **GitHub Topics:**
 
